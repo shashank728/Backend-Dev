@@ -1,1 +1,60 @@
 this is the first commands file
+1. pwd
+
+Note: Shows the present working directory (current location).
+
+2. ls
+
+Note: Lists all files and folders in the current directory.
+
+3. ls -l
+
+Note: Displays files with details like permission, size, and date.
+
+4. cd folder_name
+
+Note: Changes directory to the specified folder.
+
+5. cd ..
+
+Note: Moves one level up from the current directory.
+
+6. mkdir folder_name
+
+Note: Creates a new directory.
+
+7. rmdir folder_name
+
+Note: Deletes an empty directory.
+
+8. touch file.txt
+
+Note: Creates a new empty file.
+
+9. rm file.txt
+
+Note: Removes (deletes) a file.
+
+10. rm -r folder_name
+
+Note: Deletes a directory along with its contents.
+
+11. cp source.txt destination.txt
+
+Note: Copies a file from source to destination.
+
+12. mv oldname.txt newname.txt
+
+Note: Renames or moves a file.
+
+13. cat file.txt
+
+Note: Displays the content of a file.
+
+14. clear
+
+Note: Clears the terminal screen.
+
+15. history
+
+Note: Shows previously used commands.
